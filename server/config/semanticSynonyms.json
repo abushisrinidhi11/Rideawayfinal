@@ -1,0 +1,7 @@
+{
+  "cheap": ["budget","affordable","economical","low cost"],
+  "luxury": ["premium","executive","high end","upscale"],
+  "family": ["spacious","comfortable","large"],
+  "suv": ["adventure","offroad","family"],
+  "electric": ["ev","battery","eco friendly"]
+}

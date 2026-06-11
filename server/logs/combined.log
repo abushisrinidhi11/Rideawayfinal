@@ -1,0 +1,2 @@
+{"level":"info","message":"Queue processor started","service":"rideaway-api"}
+{"level":"info","message":"Performance monitoring started (interval: 300000ms)","service":"rideaway-api"}
